@@ -1,0 +1,23 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+
+## Test results
+**/TestResults/
+*.trx
+
+## Rider / VS
+.vs/
+.idea/
+*.DotSettings.user
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Godot
+.godot/
+export_presets.cfg
+*.translation
